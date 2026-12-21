@@ -182,6 +182,7 @@ footer p { margin: 0; }
 
 .figma-embed { position: relative; width: 100%; aspect-ratio: 16 / 10; border-radius: 16px; overflow: hidden; margin: 2rem 0 0.5rem; background: var(--lilac-soft); }
 .figma-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.figma-embed.is-mobile-proto { width: 100%; max-width: 420px; aspect-ratio: 375 / 812; margin-left: auto; margin-right: auto; }
 .figma-fallback { margin: 0 0 2rem; font-size: 0.9375rem; }
 
 .missing-asset {
