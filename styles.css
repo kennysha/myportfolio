@@ -147,6 +147,30 @@ footer p { margin: 0; }
 .project-subtitle { font-family: var(--serif); font-size: 1.25rem; color: var(--muted); max-width: 48ch; margin: 1rem 0 0; }
 .project-year { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--mauve); margin: 0.75rem 0 0; }
 
+/* Passcode gate */
+.gate { padding-top: 6rem; padding-bottom: 4rem; display: flex; justify-content: center; }
+.gate[hidden] { display: none; }
+.gate-box { max-width: 36ch; text-align: center; }
+.gate-box h1 { font-size: clamp(2rem, 5vw, 2.75rem); max-width: none; }
+.gate-box .project-subtitle { margin-left: auto; margin-right: auto; }
+#gate-form { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin: 1.75rem 0 0; }
+#gate-form input {
+  font: inherit; padding: 0.55rem 1rem; border-radius: 999px;
+  border: 1px solid var(--lilac); background: #fff; color: var(--ink); min-width: 14rem;
+}
+#gate-form input:focus-visible { outline: 3px solid var(--mauve); outline-offset: 2px; }
+#gate-form .button { border: 0; }
+.gate-error { color: #B3261E; font-size: 0.9375rem; margin: 1rem 0 0; }
+.gate-hint { font-size: 0.9375rem; margin: 1.5rem 0 0; }
+
+/* Password-protected badge on work-list / featured cards */
+.badge-protected {
+  display: inline-block; font-size: 0.75rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.04em; color: var(--mauve);
+  background: var(--lilac-soft); border-radius: 999px; padding: 0.15rem 0.6rem; margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
 .process-diagram { --orange: #C2660B; --orange-deep: #8A4608; --orange-soft: #F6DFC2; margin: 1.5rem 0 1rem; border: 1px solid #E8DAC4; border-radius: 14px; padding: 1rem clamp(0.5rem, 3vw, 2rem) 1.25rem; background: #FDFBF8; }
 .process-diagram svg { display: block; width: 100%; height: auto; }
 .process-diagram .grid-dot { fill: var(--orange); opacity: 0.18; }
