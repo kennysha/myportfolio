@@ -191,7 +191,7 @@ footer p { margin: 0; }
 #case-study > section.hero-visual { width: 100%; margin: 0; padding: 0; background: var(--bg); color: var(--ink); overflow: hidden; }
 .hero-visual-inner {
   width: var(--page); margin: 0 auto; padding: 4.5rem 0;
-  display: grid; grid-template-columns: 1fr minmax(0, 44%); gap: 3rem; align-items: start;
+  display: grid; grid-template-columns: 1fr minmax(0, 52%); gap: 2rem; align-items: start;
 }
 .hero-visual h1 { color: var(--ink); max-width: 14ch; }
 .hero-visual .eyebrow { color: var(--mauve); margin: 0; }
@@ -261,6 +261,20 @@ footer p { margin: 0; }
 .info-card-label { font-size: 0.8125rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--mauve); margin: 0 0 0.5rem; }
 .info-card p:last-child { margin: 0; }
 
+/* Problem section */
+.problem-signals { grid-template-columns: repeat(3, 1fr); margin-top: 1.5rem; }
+@media (max-width: 760px) { .problem-signals { grid-template-columns: 1fr; } }
+.problem-reframe { margin-top: 2.5rem; border-left: 3px solid var(--mauve); padding: 1.25rem 1.5rem; background: var(--lilac-soft); border-radius: 0 10px 10px 0; }
+.problem-reframe .eyebrow { margin: 0 0 0.5rem; }
+.problem-reframe p:last-child { margin: 0; }
+.audit-list { list-style: none; counter-reset: audit; padding: 0; margin: 1rem 0 0; }
+.audit-list li { counter-increment: audit; padding: 0.75rem 0; border-bottom: 1px solid var(--lilac-soft); font-size: 0.9375rem; line-height: 1.5; color: var(--muted); }
+.audit-list li:last-child { border-bottom: none; }
+.audit-list li::before { content: "0" counter(audit); font-family: var(--serif); font-weight: 500; color: var(--mauve); margin-right: 0.75rem; }
+.audit-list li strong { color: var(--ink); }
+.problem-callout { margin-top: 1.5rem; background: var(--lilac-soft); border-radius: 10px; padding: 1.25rem 1.5rem; }
+.problem-callout p { margin: 0; font-size: 1.0625rem; line-height: 1.55; color: var(--ink); }
+
 /* Product goals cards */
 .goals-section { padding-top: 2.5rem; }
 .goal-cards { grid-template-columns: repeat(3, 1fr); margin-top: 1.75rem; }
@@ -281,6 +295,7 @@ footer p { margin: 0; }
 }
 .hmw-box svg { flex: none; margin-top: 0.2rem; color: var(--mauve); }
 .hmw-box p { font-family: var(--serif); font-size: 1.375rem; line-height: 1.4; color: var(--ink); margin: 0; }
+.hmw-box + .eyebrow { margin-top: 3.5rem; }
 @media (max-width: 760px) { .goal-cards { grid-template-columns: 1fr; } }
 
 .tag-list { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0.5rem 0 0; padding: 0; }
