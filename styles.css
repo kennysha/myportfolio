@@ -148,9 +148,9 @@ footer p { margin: 0; }
 .project-subtitle { font-family: var(--serif); font-size: 1.25rem; color: var(--muted); max-width: 48ch; margin: 1rem 0 0; }
 .project-year { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--mauve); margin: 0.75rem 0 0; }
 .project-meta-section { padding-top: 1.5rem; padding-bottom: 0; }
-.project-meta.project-meta-hero { margin-top: 2rem; max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem 1rem; }
+.project-meta.project-meta-hero { margin-top: 2rem; max-width: none; grid-template-columns: 1fr; gap: 0.5rem; border: none; padding: 0; }
+.project-meta-hero > div { display: grid; grid-template-columns: 7rem 1fr; gap: 0.5rem; align-items: baseline; }
 .project-meta-hero dt { font-size: 0.75rem; }
-@media (min-width: 761px) and (max-width: 1000px) { .project-meta.project-meta-hero { grid-template-columns: repeat(2, 1fr); } }
 
 /* Impact metrics strip (standalone section below hero) */
 .metrics-section { padding-top: 0; padding-bottom: 0; }
@@ -177,10 +177,15 @@ footer p { margin: 0; }
   .metric:last-child { padding-bottom: 0; border-bottom: 0; }
 }
 
-/* Single result callout inside hero copy */
-.hero-result { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--lilac-soft); }
-.hero-result .eyebrow { margin-bottom: 0.5rem; }
-.hero-result .metric-number { font-size: clamp(2rem, 4vw, 2.5rem); }
+/* Goals + results unified grid */
+.goals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.goal-col { display: flex; flex-direction: column; gap: 0; }
+.goal-col .info-card { flex: 1; }
+.goal-result { padding: 1.25rem 1.5rem; border-top: 1px solid var(--lilac-soft); }
+.goal-result .metric-number { font-family: var(--serif); font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 500; color: var(--mauve); line-height: 1; margin: 0; letter-spacing: -0.02em; }
+.goal-result .metric-label { font-weight: 600; margin: 0.4rem 0 0; font-size: 0.9rem; }
+.goal-result .metric-note { font-size: 0.8125rem; color: var(--muted); margin: 0.2rem 0 0; }
+@media (max-width: 760px) { .goals-grid { grid-template-columns: 1fr; } }
 
 /* Hero with framed product screenshot */
 #case-study > section.hero-visual { width: 100%; margin: 0; padding: 0; background: var(--bg); color: var(--ink); overflow: hidden; }
@@ -244,7 +249,8 @@ footer p { margin: 0; }
 
 /* Case-study context section (label col + content col) */
 .context { display: grid; grid-template-columns: minmax(0, 280px) 1fr; gap: 2.5rem; align-items: start; margin-top: 1.5rem; }
-.context h2 { margin: 0.5rem 0 0; }
+.context h2 { margin: 0; }
+.context > div:last-child > p:first-child { margin-top: 0; }
 @media (max-width: 760px) { .context { grid-template-columns: 1fr; } }
 
 .eyebrow { display: block; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--mauve); font-weight: 600; margin: 2rem 0 0.75rem; }
