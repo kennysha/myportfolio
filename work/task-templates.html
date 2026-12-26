@@ -280,32 +280,91 @@
         <h2>Understand the current experience before changing it.</h2>
         <p class="lead">I ran a baseline usability study in May, reviewed how people navigated the existing template editor, then used the evidence alongside stakeholder feedback to guide the redesign. A second test in June examined the updated experience.</p>
 
-        <div class="journey" aria-label="Project research and design process">
-          <article>
+        <div class="journey" role="tablist" aria-label="Project research and design process">
+          <article role="tab" aria-selected="true" tabindex="0" data-tab="0">
             <time>May 2026</time>
             <h3>Part 1: Baseline testing</h3>
             <p>Evaluate the existing experience.</p>
           </article>
-          <article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="1">
             <time>Discovery</time>
             <h3>Research synthesis</h3>
             <p>Identify friction, knowledge gaps and opportunities.</p>
           </article>
-          <article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="2">
             <time>Design</time>
             <h3>Four iterations</h3>
             <p>Refine structure, controls and terminology.</p>
           </article>
-          <article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="3">
             <time>June 2026</time>
             <h3>Part 2: Comparative testing</h3>
             <p>Evaluate the updated prototype.</p>
           </article>
-          <article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="4">
             <time>July 2026</time>
             <h3>Recommendations</h3>
             <p>Share findings and define further improvements.</p>
           </article>
+        </div>
+
+        <div class="journey-panels">
+          <div class="journey-panel" role="tabpanel" data-panel="0">
+            <p class="eyebrow">Baseline Findings</p>
+            <h2>The form relied on knowledge people didn&rsquo;t have</h2>
+            <p class="lead">New hires took <strong>2.2 times as long</strong> as super users on the main form. Only the two super users moved through it with confidence&mdash;everyone else guessed.</p>
+
+            <div class="finding-grid">
+              <div class="finding-row">
+                <span class="finding-num">8/10</span>
+                <div>
+                  <strong>Failed to create a token.</strong> Without prior system knowledge, people could not work out what tokens were or how to use them.
+                </div>
+              </div>
+              <div class="finding-row">
+                <span class="finding-num">9/10</span>
+                <div>
+                  <strong>Struggled to find the due date.</strong> The task due date was easy to miss, and its token-based input and offset rules confused 8 of 10 participants.
+                </div>
+              </div>
+              <div class="finding-row">
+                <span class="finding-num">50/50</span>
+                <div>
+                  <strong>Split on what a field was for.</strong> Participants couldn&rsquo;t tell template fields from task fields. Many typed the same text into two look-alike description fields just to move on.
+                </div>
+              </div>
+              <div class="finding-row">
+                <span class="finding-num">80%</span>
+                <div>
+                  <strong>Unsure they set it up right.</strong> Unclear results and unhelpful error messages left people double- and triple-checking their work.
+                </div>
+              </div>
+            </div>
+
+            <div class="findings-quotes">
+              <blockquote>&ldquo;Teach us how to use.&rdquo; <cite>New hire</cite></blockquote>
+              <blockquote>&ldquo;I&rsquo;m just guessing.&rdquo; <cite>Intermediate user</cite></blockquote>
+            </div>
+
+            <div class="findings-callout">
+              <p class="eyebrow">What this meant</p>
+              <p class="findings-callout-text">Tooltips could answer &ldquo;what is this field?&rdquo;, but not &ldquo;why are there two description fields?&rdquo; or &ldquo;where is the due date?&rdquo;. The structure itself had to change, not just the help text.</p>
+            </div>
+            <p class="findings-note">Testing also surfaced a bug: an error state that wouldn&rsquo;t clear and could lose work on refresh. I flagged it to the product team with the findings.</p>
+          </div>
+
+          <div class="journey-panel" role="tabpanel" data-panel="1" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="2" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="3" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="4" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
         </div>
       </section>
 
@@ -376,6 +435,29 @@
       zoomClose.addEventListener('click', function () { zoom.close(); });
       zoom.addEventListener('click', function (e) {
         if (e.target === zoom) zoom.close();
+      });
+
+      var tabs = document.querySelectorAll('.journey [role="tab"]');
+      var panels = document.querySelectorAll('.journey-panel');
+      function selectTab(i) {
+        tabs.forEach(function (t, idx) {
+          var active = idx === i;
+          t.setAttribute('aria-selected', active);
+          t.tabIndex = active ? 0 : -1;
+        });
+        panels.forEach(function (p, idx) {
+          p.hidden = idx !== i;
+        });
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          selectTab(Number(tab.dataset.tab));
+        });
+        tab.addEventListener('keydown', function (e) {
+          var idx = Number(tab.dataset.tab);
+          if (e.key === 'ArrowRight') { e.preventDefault(); var next = (idx + 1) % tabs.length; selectTab(next); tabs[next].focus(); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); var prev = (idx - 1 + tabs.length) % tabs.length; selectTab(prev); tabs[prev].focus(); }
+        });
       });
     })();
   </script>
