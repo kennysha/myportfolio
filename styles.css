@@ -401,6 +401,61 @@ footer p { margin: 0; }
 .todo-link { color: var(--muted); border-bottom: 1px dashed var(--lilac); }
 .todo-link small { font-size: 0.8125rem; }
 
+/* Discovery & Research timeline */
+.journey {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  margin: 2rem 0 0;
+}
+.journey article {
+  position: relative;
+  border-top: 2px solid var(--lilac);
+  padding: 1.25rem 1.25rem 0 0;
+}
+.journey article::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--mauve);
+}
+.journey article:last-child {
+  border-color: var(--lilac-soft);
+}
+.journey time {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--mauve);
+}
+.journey h3 {
+  font-size: 1.0625rem;
+  margin: 0.4rem 0 0;
+}
+.journey p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin: 0.25rem 0 0;
+}
+@media (max-width: 760px) {
+  .journey {
+    grid-template-columns: 1fr;
+    margin-left: 5px;
+  }
+  .journey article {
+    border-top: 0;
+    border-left: 2px solid var(--lilac);
+    padding: 0 0 1.5rem 1.25rem;
+  }
+  .journey article::before {
+    top: 4px;
+    left: -6px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
