@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=1224b">
+  <link rel="stylesheet" href="../styles.css?v=1226a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -82,8 +82,8 @@
             <h2>A Jira-like task tool inside a company intranet</h2>
           </div>
           <div>
-            <p>The company intranet does a bit of everything: company news, time tracking and a task tool that works much like Jira. Employees create tasks, add checklists and assign work to each other.</p>
-            <p><strong>Task templates</strong> let people build reusable tasks: the same description, checklist and due-date rules every time. The feature is powerful, but the form behind it was hard to use.</p>
+            <p>This feature sits inside a company intranet platform that contains a bit of everything: company news, time tracking, a company directory, training and various resources&mdash;all designed to support employees in their daily work. It also includes a task tool, similar to Jira, for tracking work and subtasks, assigning ownership, attaching reference files and making comments.</p>
+            <p><strong>Task templates</strong> let people build reusable tasks: the same description, checklist and due-date rules every time. The feature is powerful, but difficult to use.</p>
             <p>The redesigned tool helps teams configure those reusable checklists, dynamic inputs and conditional rules to generate tasks for recurring work &mdash; without fighting the form to do it.</p>
 
             <p class="eyebrow">Who uses it</p>
@@ -100,11 +100,6 @@
 
           </div>
         </div>
-      </section>
-
-      <section class="project-body overview-section">
-        <p class="eyebrow">Project Overview</p>
-        <p class="lead">Task Templates allow internal team members to configure reusable tasks with checklists, dynamic fields, due dates and conditional behavior. Once configured, a template can generate tasks for repeatable work without starting from scratch each time.</p>
       </section>
 
       <section class="project-body problem-section">
@@ -149,6 +144,62 @@
           <div class="info-card">
             <p class="info-card-label">Misrepresented system</p>
             <p>The interface didn&rsquo;t reflect the true relationship between the template and the task it generates.</p>
+          </div>
+        </div>
+
+        <div class="ux-audit">
+          <p class="eyebrow">Legacy Experience &middot; UX Audit</p>
+          <h3>Five usability issues in the original editor.</h3>
+          <div class="ux-audit-layout">
+            <figure class="ux-audit-screenshot">
+              <div class="window">
+                <div class="window-screen">
+                  <img src="../assets/task-templates/original-editor.png" alt="Original task template editor showing form fields, tokens panel, and rich text editors with annotation pointing out placeholder text that must be manually removed">
+                </div>
+                <button type="button" class="window-expand" data-zoom-src="../assets/task-templates/original-editor.png" data-zoom-title="Original task template editor" aria-label="Expand full screenshot">&#10530;</button>
+              </div>
+              <figcaption>
+                <span>Original editor &middot; cropped Figma export</span>
+                <button type="button" class="window-expand enlarge-link" data-zoom-src="../assets/task-templates/original-editor.png" data-zoom-title="Original task template editor" aria-label="Enlarge screenshot">Enlarge</button>
+              </figcaption>
+            </figure>
+            <div class="ux-audit-findings">
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Unclear page purpose</strong>
+                  <p>No clear page title in the legacy experience.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Weak information hierarchy</strong>
+                  <p>Important metadata could be easily overlooked.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Hidden interactions</strong>
+                  <p>Some fields required an extra action before editing.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Similar text fields</strong>
+                  <p>Introduction and description were difficult to distinguish.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Unclear configuration</strong>
+                  <p>Complex options offered limited clarity and feedback.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
