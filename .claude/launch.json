@@ -7,6 +7,13 @@
       "runtimeArgs": ["-c", "python3 -m http.server \"$PORT\""],
       "port": 4174,
       "autoPort": true
+    },
+    {
+      "name": "task-templates-source",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "cd \"assets/Case study professional designer assets/Task_Templates_Case_Study_Source\" && python3 -m http.server \"$PORT\""],
+      "port": 4175,
+      "autoPort": true
     }
   ]
 }

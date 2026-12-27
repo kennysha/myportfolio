@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shannon Kenny — Task Templates</title>
+  <meta name="description" content="A research-led redesign of an enterprise task template editor.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23B9A3E3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=1226a">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../index.html">Shannon Kenny</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../index.html">About</a></li><li><a href="../featured-work.html">Featured Work</a></li><li><a href="../work.html" aria-current="page">Work</a></li><li><a href="../photography.html">Photography</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="gate" id="gate">
+      <div class="gate-box">
+        <p class="project-year">Password protected</p>
+        <h1>Task Templates</h1>
+        <p class="project-subtitle">This case study covers an internal enterprise product. Enter the passcode to view it.</p>
+        <form id="gate-form" novalidate>
+          <label for="gate-passcode" class="skip">Passcode</label>
+          <input type="password" id="gate-passcode" name="passcode" placeholder="Enter passcode" autocomplete="off" inputmode="text" required>
+          <button type="submit" class="button">Unlock</button>
+        </form>
+        <p id="gate-error" class="gate-error" role="alert" hidden>Incorrect passcode. Please try again.</p>
+        <p class="gate-hint">Need access? <a href="mailto:kennysha@umich.edu">Email me</a> for the passcode.</p>
+      </div>
+    </section>
+
+    <div id="case-study" hidden>
+      <section class="hero-visual" id="top">
+        <div class="hero-visual-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Enterprise UX &middot; Research-led redesign &middot; 2026</p>
+            <h1>Task Templates</h1>
+            <p class="hero-story">Improving clarity for a complex and confusing workflow.</p>
+
+            <dl class="project-meta project-meta-hero">
+              <div><dt>My Role</dt><dd>Lead UX Designer / Researcher</dd></div>
+              <div><dt>Team</dt><dd>Product Owner &amp; Product Team, UX Writer, Engineering</dd></div>
+              <div><dt>Timeline</dt><dd>May&ndash;July 2026</dd></div>
+              <div><dt>Methods</dt><dd>UX audit, usability testing, prototyping</dd></div>
+            </dl>
+
+          </div>
+          <figure class="hero-art">
+            <div class="window">
+              <div class="window-screen">
+                <img src="../assets/task-templates/Task Template - Final.png" alt="Final Task Template editor showing template information, task input form with tokens, task content and settings, file attachments and checklist items">
+              </div>
+              <button type="button" class="window-expand" data-zoom-src="../assets/task-templates/Task Template - Final.png" data-zoom-title="Final Task Template editor &mdash; full screenshot" aria-label="Expand full screenshot">&#10530;</button>
+            </div>
+            <figcaption>
+              <span>Final design</span>
+              <span>Scroll to explore &middot; click to enlarge</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="project-body story-section">
+        <p class="eyebrow">Long Story Short</p>
+        <h2>I turned a request for tooltips into a research-backed redesign</h2>
+        <p class="lead">As the lead UX designer and researcher, I questioned the initially proposed solution, tested the new template design with real users, and redesigned it with the product team.</p>
+
+        <div class="before-after">
+          <figure class="before-after-panel">
+            <div class="before-after-label">Before</div>
+            <div class="window">
+              <div class="window-screen">
+                <img src="../assets/task-templates/Before.png" alt="Original task template editor with unclear hierarchy, confusing field labels and hidden interactions">
+              </div>
+              <button type="button" class="window-expand" data-zoom-src="../assets/task-templates/Before.png" data-zoom-title="Original task template editor" aria-label="Expand original editor screenshot">&#10530;</button>
+            </div>
+            <figcaption>Unclear labels, hidden interactions, confusing layout</figcaption>
+          </figure>
+          <figure class="before-after-panel">
+            <div class="before-after-label">After</div>
+            <div class="window">
+              <div class="window-screen">
+                <img src="../assets/task-templates/Task Template - Final.png" alt="Redesigned task template editor with clear sections, descriptive labels, and logical grouping of template information, input form, and task content">
+              </div>
+              <button type="button" class="window-expand" data-zoom-src="../assets/task-templates/Task Template - Final.png" data-zoom-title="Redesigned task template editor" aria-label="Expand redesigned editor screenshot">&#10530;</button>
+            </div>
+            <figcaption>Clear sections, descriptive labels, logical structure</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="project-body">
+        <p class="eyebrow">Context</p>
+        <div class="context">
+          <div>
+            <h2>A Jira-like task tool inside a company intranet</h2>
+          </div>
+          <div>
+            <p>This feature sits inside a company intranet platform that contains a bit of everything: company news, time tracking, a company directory, training and various resources&mdash;all designed to support employees in their daily work. It also includes a task tool, similar to Jira, for tracking work and subtasks, assigning ownership, attaching reference files and making comments.</p>
+            <p><strong>Task templates</strong> let people build reusable tasks: the same description, checklist and due-date rules every time. The feature is powerful, but difficult to use.</p>
+            <p>The redesigned tool helps teams configure those reusable checklists, dynamic inputs and conditional rules to generate tasks for recurring work &mdash; without fighting the form to do it.</p>
+
+            <p class="eyebrow">Who uses it</p>
+            <div class="info-cards">
+              <div class="info-card">
+                <p class="info-card-label">Primary users</p>
+                <p>Employees who build and use templates often, including the engagement team.</p>
+              </div>
+              <div class="info-card">
+                <p class="info-card-label">Secondary users</p>
+                <p>Everyone else who creates, manages or completes tasks.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="project-body problem-section">
+        <p class="eyebrow">The Problem</p>
+        <div class="context">
+          <div>
+            <h2>This feature caused consistent, and considerable confusion.</h2>
+          </div>
+          <div>
+            <p>Our stakeholders received frequent questions from employees attempting to use the Task Template input form, and noted the considerable confusion this feature caused.</p>
+          </div>
+        </div>
+        <div class="context">
+          <div>
+            <h2>The request was to add tooltips&mdash;the problem was bigger.</h2>
+          </div>
+          <div>
+            <p>To address user confusion and reduce the number of questions they received about how to use the feature, stakeholders asked UX to add tooltips&mdash;short explanations for input fields, labels and sections to help users understand the form.</p>
+          </div>
+        </div>
+        <div class="context">
+          <div>
+            <h2>Our UX analysis found several deeper issues.</h2>
+          </div>
+          <div>
+            <p>But upon closer UX inspection, we found problems that tooltips alone couldn&rsquo;t fix.</p>
+            <p>Labels and terminology were unclear. The behavior of certain inputs was confusing. And the way the template was presented to the user didn&rsquo;t reflect how the system actually worked. The system was already complex, and the interface muddled it further&mdash;obscuring the relationship between the template form and the task it would generate. Users couldn&rsquo;t tell how their actions on this page would affect the resulting template or task.</p>
+            <p>Adding a few tooltips would be putting bandaids on a deeper, widespread problem. We presented additional recommendations for what we would change to improve clarity across the form. The product team and stakeholders were receptive, and we moved forward with a broader redesign.</p>
+          </div>
+        </div>
+
+        <div class="info-cards problem-signals">
+          <div class="info-card">
+            <p class="info-card-label">Unclear &amp; inconsistent terminology</p>
+            <p>Labels and field names were vague or confusing, making it hard to know what each input was for.</p>
+            <p>Terminology was also inconsistent&mdash;elements like extra settings and input forms had no clear or consistent way to reference what they were, making it nearly impossible for users to figure out on their own.</p>
+          </div>
+          <div class="info-card">
+            <p class="info-card-label">Confusing functionality</p>
+            <p>Input behaviors were unintuitive and highly complex, to the point where users couldn&rsquo;t predict what effect their actions would have.</p>
+          </div>
+          <div class="info-card">
+            <p class="info-card-label">Misrepresented system</p>
+            <p>The interface didn&rsquo;t reflect the true relationship between the template and the task it generates.</p>
+          </div>
+        </div>
+
+        <div class="ux-audit">
+          <p class="eyebrow">Legacy Experience &middot; UX Audit</p>
+          <h3>Five usability issues in the original editor.</h3>
+          <div class="ux-audit-layout">
+            <figure class="ux-audit-screenshot">
+              <div class="window">
+                <div class="window-screen">
+                  <img src="../assets/task-templates/Before.png" alt="Original task template editor showing form fields, tokens panel, and rich text editors with annotation pointing out placeholder text that must be manually removed">
+                </div>
+                <button type="button" class="window-expand" data-zoom-src="../assets/task-templates/Before.png" data-zoom-title="Original task template editor" aria-label="Expand full screenshot">&#10530;</button>
+              </div>
+              <figcaption>
+                <span>Original editor &middot; cropped Figma export</span>
+                <button type="button" class="window-expand enlarge-link" data-zoom-src="../assets/task-templates/Before.png" data-zoom-title="Original task template editor" aria-label="Enlarge screenshot">Enlarge</button>
+              </figcaption>
+            </figure>
+            <div class="ux-audit-findings">
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Unclear page purpose</strong>
+                  <p>No clear page title in the legacy experience.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Weak information hierarchy</strong>
+                  <p>Important metadata could be easily overlooked.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Hidden interactions</strong>
+                  <p>Some fields required an extra action before editing.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Similar text fields</strong>
+                  <p>Introduction and description were difficult to distinguish.</p>
+                </div>
+              </div>
+              <div class="ux-audit-finding">
+                <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#C8553D" fill-opacity=".12"/><path d="M10 10l8 8M18 10l-8 8" stroke="#C8553D" stroke-width="2" stroke-linecap="round"/></svg>
+                <div>
+                  <strong>Unclear configuration</strong>
+                  <p>Complex options offered limited clarity and feedback.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2>A reusable template should make work easier, not harder.</h2>
+
+        <div class="hmw-box">
+          <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+          <p>How might we help employees set up task templates confidently and efficiently, without needing expert knowledge?</p>
+        </div>
+
+        <p class="eyebrow">Our approach</p>
+        <h3>A two-part testing plan</h3>
+        <p>We designed a two-round study: the first to confirm and validate our initial assessment of the usability issues against the current workflow, and the second to validate the redesign and measure improvement.</p>
+
+        <div class="info-cards problem-signals">
+          <div class="info-card">
+            <p class="info-card-label">Speed</p>
+            <p>Can users fill out a template in less time?</p>
+            <p class="goal-measure">Measured by: time on task</p>
+          </div>
+          <div class="info-card">
+            <p class="info-card-label">Comprehension</p>
+            <p>Do users understand the purpose of the form and what each field does?</p>
+            <p class="goal-measure">Measured by: task success, self-rated understanding</p>
+          </div>
+          <div class="info-card">
+            <p class="info-card-label">Confidence</p>
+            <p>Can users complete the form on their own, without needing to ask for help?</p>
+            <p class="goal-measure">Measured by: reported confidence level</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-body goals-section">
+        <p class="eyebrow">Project Goals &amp; Results</p>
+        <div class="goals-grid">
+          <div class="goal-col">
+            <div class="info-card">
+              <h3>Speed</h3>
+              <p>Fill out a template in less time.</p>
+              <p class="goal-measure">Measured by: time on task</p>
+            </div>
+            <div class="goal-result">
+              <p class="metric-number">&minus;18%</p>
+              <p class="metric-label">Average completion time</p>
+              <p class="metric-note">36.2 &rarr; 29.8 min</p>
+            </div>
+          </div>
+          <div class="goal-col">
+            <div class="info-card">
+              <h3>Comprehension</h3>
+              <p>Understand what the template and each field are for.</p>
+              <p class="goal-measure">Measured by: task success, self-rated understanding</p>
+            </div>
+            <div class="goal-result">
+              <p class="metric-number">100%</p>
+              <p class="metric-label">Task success rate</p>
+              <p class="metric-note">All participants completed the template</p>
+            </div>
+          </div>
+          <div class="goal-col">
+            <div class="info-card">
+              <h3>Confidence</h3>
+              <p>Feel sure the template is set up correctly.</p>
+              <p class="goal-measure">Measured by: reported confidence level</p>
+            </div>
+            <div class="goal-result">
+              <p class="metric-number">2 &rarr; 0</p>
+              <p class="metric-label">&ldquo;Not confident at all&rdquo;</p>
+              <p class="metric-note">No one felt unsure after the redesign</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="project-body research-section">
+        <p class="eyebrow">Discovery &amp; Research</p>
+        <h2>Understand the current experience before changing it.</h2>
+        <p class="lead">I ran a baseline usability study in May, reviewed how people navigated the existing template editor, then used the evidence alongside stakeholder feedback to guide the redesign. A second test in June examined the updated experience.</p>
+
+        <div class="journey" role="tablist" aria-label="Project research and design process">
+          <article role="tab" aria-selected="true" tabindex="0" data-tab="0">
+            <time>May 2026</time>
+            <h3>Part 1: Baseline testing</h3>
+            <p>Evaluate the existing experience.</p>
+          </article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="1">
+            <time>Discovery</time>
+            <h3>Research synthesis</h3>
+            <p>Identify friction, knowledge gaps and opportunities.</p>
+          </article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="2">
+            <time>Design</time>
+            <h3>Four iterations</h3>
+            <p>Refine structure, controls and terminology.</p>
+          </article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="3">
+            <time>June 2026</time>
+            <h3>Part 2: Comparative testing</h3>
+            <p>Evaluate the updated prototype.</p>
+          </article>
+          <article role="tab" aria-selected="false" tabindex="-1" data-tab="4">
+            <time>July 2026</time>
+            <h3>Recommendations</h3>
+            <p>Share findings and define further improvements.</p>
+          </article>
+        </div>
+
+        <div class="journey-panels">
+          <div class="journey-panel" role="tabpanel" data-panel="0">
+            <p class="eyebrow">Baseline Findings</p>
+            <h2>The template required knowledge people didn&rsquo;t have</h2>
+            <div class="findings-split">
+              <div class="findings-narrative">
+                <p>New hires and intermediate users took <strong>2.2 times as long</strong> to complete the template as super users. Only the two super users moved through it with confidence&mdash;everyone else guessed.</p>
+
+                <div class="findings-quotes">
+                  <blockquote>&ldquo;Teach us how to use.&rdquo; <cite>New hire</cite></blockquote>
+                  <blockquote>&ldquo;I&rsquo;m just guessing.&rdquo; <cite>Intermediate user</cite></blockquote>
+                </div>
+              </div>
+
+              <div class="finding-grid">
+                <div class="finding-row">
+                  <span class="finding-num">8/10</span>
+                  <div>
+                    <strong>Failed to create a token.</strong> Without prior system knowledge, people could not work out what tokens were or how to use them.
+                  </div>
+                </div>
+                <div class="finding-row">
+                  <span class="finding-num">9/10</span>
+                  <div>
+                    <strong>Struggled to find the due date.</strong> The task due date was easy to miss, and its token-based input and offset rules confused 8 of 10 participants.
+                  </div>
+                </div>
+                <div class="finding-row">
+                  <span class="finding-num">50/50</span>
+                  <div>
+                    <strong>Split on what a field was for.</strong> Participants couldn&rsquo;t tell template fields from task fields. Many typed the same text into two look-alike description fields just to move on.
+                  </div>
+                </div>
+                <div class="finding-row">
+                  <span class="finding-num">80%</span>
+                  <div>
+                    <strong>Unsure they set it up right.</strong> Unclear results and unhelpful error messages left people double- and triple-checking their work.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="findings-callout">
+              <p class="eyebrow">What this meant</p>
+              <p class="findings-callout-text">Tooltips could answer &ldquo;what is this field?&rdquo;, but not &ldquo;why are there two description fields?&rdquo; or &ldquo;where is the due date?&rdquo;. The structure itself had to change, not just the help text.</p>
+            </div>
+            <p class="findings-note">Testing also surfaced a bug: an error state that wouldn&rsquo;t clear and could lose work on refresh. I flagged it to the product team with the findings.</p>
+          </div>
+
+          <div class="journey-panel" role="tabpanel" data-panel="1" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="2" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="3" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+          <div class="journey-panel" role="tabpanel" data-panel="4" hidden>
+            <p class="tab-placeholder">Content coming soon.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <dialog class="zoom" id="zoom">
+    <div class="zoom-top">
+      <span class="zoom-title" id="zoom-title"></span>
+      <button type="button" class="zoom-close" id="zoom-close">Close</button>
+    </div>
+    <img id="zoom-img" src="" alt="">
+  </dialog>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'task-templates-unlocked';
+      var PASSCODE_HASH = '8dd5ce0f0c8c2e4a903e37d852cad0acb632aefa2d8eb1ba955a0cc56857130f';
+      var gate = document.getElementById('gate');
+      var caseStudy = document.getElementById('case-study');
+      var form = document.getElementById('gate-form');
+      var input = document.getElementById('gate-passcode');
+      var error = document.getElementById('gate-error');
+
+      function unlock() {
+        gate.hidden = true;
+        caseStudy.hidden = false;
+      }
+
+      async function hash(text) {
+        var data = new TextEncoder().encode(text);
+        var digest = await crypto.subtle.digest('SHA-256', data);
+        return Array.from(new Uint8Array(digest)).map(function (b) {
+          return b.toString(16).padStart(2, '0');
+        }).join('');
+      }
+
+      if (sessionStorage.getItem(STORAGE_KEY) === '1') {
+        unlock();
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var entered = await hash(input.value.trim());
+        if (entered === PASSCODE_HASH) {
+          sessionStorage.setItem(STORAGE_KEY, '1');
+          error.hidden = true;
+          unlock();
+        } else {
+          error.hidden = false;
+          input.select();
+        }
+      });
+
+      var zoom = document.getElementById('zoom');
+      var zoomImg = document.getElementById('zoom-img');
+      var zoomTitle = document.getElementById('zoom-title');
+      var zoomClose = document.getElementById('zoom-close');
+
+      document.querySelectorAll('[data-zoom-src]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          zoomImg.src = trigger.getAttribute('data-zoom-src');
+          zoomImg.alt = trigger.getAttribute('data-zoom-title') || '';
+          zoomTitle.textContent = trigger.getAttribute('data-zoom-title') || '';
+          zoom.showModal();
+        });
+      });
+      zoomClose.addEventListener('click', function () { zoom.close(); });
+      zoom.addEventListener('click', function (e) {
+        if (e.target === zoom) zoom.close();
+      });
+
+      var tabs = document.querySelectorAll('.journey [role="tab"]');
+      var panels = document.querySelectorAll('.journey-panel');
+      function selectTab(i) {
+        tabs.forEach(function (t, idx) {
+          var active = idx === i;
+          t.setAttribute('aria-selected', active);
+          t.tabIndex = active ? 0 : -1;
+        });
+        panels.forEach(function (p, idx) {
+          p.hidden = idx !== i;
+        });
+      }
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          selectTab(Number(tab.dataset.tab));
+        });
+        tab.addEventListener('keydown', function (e) {
+          var idx = Number(tab.dataset.tab);
+          if (e.key === 'ArrowRight') { e.preventDefault(); var next = (idx + 1) % tabs.length; selectTab(next); tabs[next].focus(); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); var prev = (idx - 1 + tabs.length) % tabs.length; selectTab(prev); tabs[prev].focus(); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
