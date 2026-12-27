@@ -587,7 +587,7 @@ footer p { margin: 0; }
   padding-top: 0.5rem;
 }
 .before-after .window-screen {
-  max-height: 414px;
+  max-height: 460px;
 }
 @media (max-width: 760px) {
   .before-after { grid-template-columns: 1fr; }
