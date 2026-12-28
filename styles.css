@@ -326,7 +326,8 @@ footer p { margin: 0; }
 }
 .hmw-box svg { flex: none; margin-top: 0.2rem; color: var(--mauve); }
 .hmw-box p { font-family: var(--serif); font-size: 1.375rem; line-height: 1.4; color: var(--ink); margin: 0; }
-.hmw-box + .eyebrow { margin-top: 3.5rem; }
+.hmw-box + .eyebrow { margin-top: 3.5rem; margin-bottom: 0; }
+.hmw-box + .eyebrow + h3 { margin-top: 0.5rem; }
 @media (max-width: 760px) { .goal-cards { grid-template-columns: 1fr; } }
 
 .tag-list { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0.5rem 0 0; padding: 0; }
