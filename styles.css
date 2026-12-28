@@ -305,7 +305,7 @@ footer p { margin: 0; }
 }
 
 /* Product goals cards */
-.goals-section { padding-top: 2.5rem; }
+#case-study > .goals-section { padding-top: 0.5rem; }
 .goal-cards { grid-template-columns: repeat(3, 1fr); margin-top: 1.75rem; }
 .goal-cards .info-card h3 { margin: 0 0 0.5rem; }
 .goal-cards .info-card p { margin-top: 0.5rem; }
@@ -317,6 +317,8 @@ footer p { margin: 0; }
 .highlight-cards .info-card h3 { display: inline; font-size: 1.1875rem; margin: 0; }
 .highlight-cards .info-card p:not(.highlight-number) { margin-top: 0.75rem; }
 @media (max-width: 760px) { .highlight-cards { grid-template-columns: 1fr; } }
+
+.ux-audit + h2 { margin-top: 5rem; margin-bottom: 2rem; }
 
 .hmw-box {
   display: flex; gap: 1rem; align-items: flex-start; margin-top: 2.5rem;
