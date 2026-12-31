@@ -392,6 +392,7 @@
   <script>
     (function () {
       var STORAGE_KEY = 'task-templates-unlocked';
+      var TTL = 60 * 60 * 1000;
       var PASSCODE_HASH = '8dd5ce0f0c8c2e4a903e37d852cad0acb632aefa2d8eb1ba955a0cc56857130f';
       var gate = document.getElementById('gate');
       var caseStudy = document.getElementById('case-study');
@@ -404,6 +405,16 @@
         caseStudy.hidden = false;
       }
 
+      function isValid() {
+        var ts = localStorage.getItem(STORAGE_KEY);
+        if (!ts) return false;
+        if (Date.now() - Number(ts) > TTL) {
+          localStorage.removeItem(STORAGE_KEY);
+          return false;
+        }
+        return true;
+      }
+
       async function hash(text) {
         var data = new TextEncoder().encode(text);
         var digest = await crypto.subtle.digest('SHA-256', data);
@@ -412,7 +423,7 @@
         }).join('');
       }
 
-      if (sessionStorage.getItem(STORAGE_KEY) === '1') {
+      if (isValid()) {
         unlock();
       }
 
@@ -420,7 +431,7 @@
         e.preventDefault();
         var entered = await hash(input.value.trim());
         if (entered === PASSCODE_HASH) {
-          sessionStorage.setItem(STORAGE_KEY, '1');
+          localStorage.setItem(STORAGE_KEY, String(Date.now()));
           error.hidden = true;
           unlock();
         } else {
