@@ -213,10 +213,11 @@ footer p { margin: 0; }
 .window-screen {
   max-height: 420px; overflow-y: scroll; overflow-x: hidden;
   border-radius: 8px; background: #fff;
+  scrollbar-width: thin; scrollbar-color: var(--lilac) transparent;
 }
-.window-screen::-webkit-scrollbar { width: 8px; }
+.window-screen::-webkit-scrollbar { -webkit-appearance: none; width: 8px; }
 .window-screen::-webkit-scrollbar-track { background: transparent; }
-.window-screen::-webkit-scrollbar-thumb { background: var(--lilac); border-radius: 4px; }
+.window-screen::-webkit-scrollbar-thumb { background: var(--lilac); border-radius: 4px; min-height: 40px; }
 .window-screen img { display: block; width: 100%; height: auto; background: #fff; }
 .hero-art figcaption {
   display: flex; justify-content: space-between; gap: 0.5rem; padding-top: 0.6rem; font-size: 0.8125rem; color: var(--muted);
